@@ -1703,3 +1703,9 @@ Odsek 8 vyžaduje, aby svietidlá fungovali nezávisle od ostatného osvetlenia 
 Odseky 10 až 13 upravujú **evidenčný záznam**: vybavenie zvláštnym výstražným svietidlom sa zapisuje do osvedčenia o evidencii časti II alebo technického osvedčenia v časti „Ďalšie úradné záznamy“, a to pri vozidlách podľa § 26 ods. 2 a 3 a pri vozidlách s prednostnou jazdou. Prenosné svietidlá bez samostatného vypínača (magnet, prísavka, rýchloupínač) sa nezapisujú. Vozidlo trvalo vybavené svietidlom bez záznamu ho nesmie používať (ods. 12); dodatočný záznam vykoná schvaľovací orgán na návrh podľa § 37 ods. 3 zákona (ods. 13).
 
 Príklad: Správca ciest dá na údržbové vozidlo pevne namontovať oranžovú svetelnú rampu. Kým nie je vybavenie zapísané v osvedčení o evidencii časti II, vozidlo nesmie svietidlo v cestnej premávke používať, hoci ho podľa § 26 ods. 2 písm. a) mať musí.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Asan/19/2020](https://obcan.justice.sk/content/public/item/215f8b5a-3e05-4016-846a-325a51843936) — 21. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Asan-19-2020.md)
+  > „Podľa názoru kasačného súdu rozdiel medzi homologizovaným a nehomologizovaným zvláštnym výstražným zariadením spočíva práve v tom, že kým prvé spĺňa technické predpoklady pre realizáciu súvisiacich formálno-právnych úkonov (napr. pre účely návrhu a montáž zvláštnych výstražných svetiel podľa § 42 vyhlášky č. 131/2018 Z.z. a § 27 vyhlášky č. 134/2018 Z.z.), druhá kategória svietidiel túto podmienku nespĺňa, a preto by napr. návrhu na jeho montáž na osobné motorové vozidlo nemohlo byť vyhovené, keďže absencia homologizácie by bránila kladnému vybaveniu takéhoto návrhu.“
+  *Poznámka:* Rozhodnutie sa týka predaja nehomologizovaných svietidiel posudzovaného ešte podľa § 19 ods. 1 vyhlášky č. 464/2009 Z. z.; k § 27 sa vyjadruje len v súvislosti s montážou zvláštnych výstražných svietidiel na vozidlo.

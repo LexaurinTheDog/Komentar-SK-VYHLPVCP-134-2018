@@ -58,6 +58,6 @@ Paragraf 25 nemá v zdroji vlastný nadpis; jeho obsah určuje systematický nad
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom je overovaná automaticky. Výklad vychádza zo samotného textu vyhlášky, jej systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom je overovaná automaticky. Výklad vychádza zo samotného textu vyhlášky, jej systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady sú fiktívne.
 
 Komentár sa poskytuje „tak, ako je“, nie je právnou radou. Licencia Apache-2.0; výkladový text © 2026 Vojtěch Říha. Ďalšie komentáre: [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
